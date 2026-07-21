@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f4f4f4;
+    margin-top: 40px;
+}
+h2 {
+    color: #333;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #0078D7;
+    color: white;
+}
+
+button:hover {
+    background-color: #005fa3;
+}
+
+video {
+    width: 700px;
+    max-width: 90%;
+    border: 2px solid #333;
+    margin-top: 20px;
+}
+
+#download {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 18px;
+    color: green;
+    text-decoration: none;
+    font-weight: bold;
+}
